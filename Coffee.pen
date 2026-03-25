@@ -1,0 +1,2327 @@
+{
+  "version": "2.9",
+  "children": [
+    {
+      "type": "frame",
+      "id": "8aFn9",
+      "x": 0,
+      "y": 0,
+      "name": "Coffee App - Home",
+      "clip": true,
+      "width": 402,
+      "height": 874,
+      "fill": "$--bg",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "fiqWA",
+          "name": "Status Bar",
+          "width": "fill_container",
+          "height": 62,
+          "padding": [
+            0,
+            24
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "bYfhU",
+              "name": "timeLabel",
+              "fill": "$--text-primary",
+              "content": "9:41",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "0rvih",
+              "name": "iconsGroup",
+              "gap": 6,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "7Onsb",
+                  "name": "signal",
+                  "width": 16,
+                  "height": 16,
+                  "iconFontName": "signal",
+                  "iconFontFamily": "lucide",
+                  "fill": "$--text-primary"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "7W1dI",
+                  "name": "wifi",
+                  "width": 16,
+                  "height": 16,
+                  "iconFontName": "wifi",
+                  "iconFontFamily": "lucide",
+                  "fill": "$--text-primary"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "3oz9E",
+                  "name": "battery",
+                  "width": 16,
+                  "height": 16,
+                  "iconFontName": "battery-full",
+                  "iconFontFamily": "lucide",
+                  "fill": "$--text-primary"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "C2kxJ",
+          "name": "Content",
+          "clip": true,
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            0,
+            24,
+            32,
+            24
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "2nNxR",
+              "name": "headerRow",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "C4fPh",
+                  "name": "headerLeft",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "zLRST",
+                      "name": "greeting",
+                      "fill": "$--text-secondary",
+                      "content": "Доброе утро",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Q1aSr",
+                      "name": "userName",
+                      "fill": "$--text-primary",
+                      "content": "Екатерина",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 24,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "VJrnZ",
+                  "name": "avatarFrame",
+                  "width": 44,
+                  "height": 44,
+                  "fill": "$--bg-accent",
+                  "cornerRadius": 22,
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "6adig",
+                      "layoutPosition": "absolute",
+                      "x": 12,
+                      "y": 12,
+                      "name": "avatarIcon",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "user",
+                      "iconFontFamily": "lucide",
+                      "fill": "$--text-on-accent"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "DKBkF",
+              "name": "Search Bar",
+              "width": "fill_container",
+              "height": 52,
+              "fill": "$--bg-card",
+              "cornerRadius": 16,
+              "gap": 10,
+              "padding": [
+                0,
+                16
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "3YMNv",
+                  "name": "searchIcon",
+                  "width": 18,
+                  "height": 18,
+                  "iconFontName": "search",
+                  "iconFontFamily": "lucide",
+                  "fill": "$--text-tertiary"
+                },
+                {
+                  "type": "text",
+                  "id": "IujBs",
+                  "name": "searchText",
+                  "fill": "$--text-tertiary",
+                  "content": "Найти кофе...",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "K9qVa",
+                  "name": "spacer",
+                  "width": "fill_container",
+                  "height": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "8IwQ4",
+                  "name": "filterBtn",
+                  "width": 36,
+                  "height": 36,
+                  "fill": "$--bg-accent",
+                  "cornerRadius": 10,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "EZWbb",
+                      "layoutPosition": "absolute",
+                      "x": 10,
+                      "y": 10,
+                      "name": "filterIcon",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "sliders-horizontal",
+                      "iconFontFamily": "lucide",
+                      "fill": "$--text-on-accent"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "MlFc1",
+              "name": "Promo Banner",
+              "clip": true,
+              "width": "fill_container",
+              "height": 160,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "./images/generated-1773823883363.png",
+                "mode": "fill"
+              },
+              "cornerRadius": 20,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "3rTqa",
+                  "layoutPosition": "absolute",
+                  "x": 0,
+                  "y": 0,
+                  "name": "bannerOverlay",
+                  "width": 354,
+                  "height": 160,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 0,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#00000000",
+                        "position": 0
+                      },
+                      {
+                        "color": "#000000BB",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "layout": "vertical",
+                  "padding": 20,
+                  "justifyContent": "end",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ag043",
+                      "name": "promoTag",
+                      "fill": "$--star",
+                      "cornerRadius": 10,
+                      "padding": [
+                        4,
+                        10
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "k5zyQ",
+                          "name": "promoTagText",
+                          "fill": "$--text-primary",
+                          "content": "АКЦИЯ",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "1lc9U",
+                      "name": "promoTitle",
+                      "fill": "$--text-on-accent",
+                      "content": "Купи один — второй БЕСПЛАТНО",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "AEDQT",
+              "name": "Categories",
+              "width": "fill_container",
+              "gap": 10,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "SmSm0",
+                  "name": "cat1",
+                  "fill": "$--bg-accent",
+                  "cornerRadius": 20,
+                  "padding": [
+                    8,
+                    16
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "4pwQ7",
+                      "name": "cat1Text",
+                      "fill": "$--text-on-accent",
+                      "content": "Все",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "NfJsa",
+                  "name": "cat2",
+                  "fill": "$--bg-card",
+                  "cornerRadius": 20,
+                  "padding": [
+                    8,
+                    16
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "PQrJ8",
+                      "name": "cat2Text",
+                      "fill": "$--text-secondary",
+                      "content": "Капучино",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "DdOYd",
+                  "name": "cat3",
+                  "fill": "$--bg-card",
+                  "cornerRadius": 20,
+                  "padding": [
+                    8,
+                    16
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "wl2Uu",
+                      "name": "cat3Text",
+                      "fill": "$--text-secondary",
+                      "content": "Латте",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "QGTHm",
+                  "name": "cat4",
+                  "fill": "$--bg-card",
+                  "cornerRadius": 20,
+                  "padding": [
+                    8,
+                    16
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "fZPZY",
+                      "name": "cat4Text",
+                      "fill": "$--text-secondary",
+                      "content": "Эспрессо",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "FIFFW",
+              "name": "Popular Section",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "5gpVV",
+                  "name": "popularHeader",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "6hF21",
+                      "name": "popularTitle",
+                      "fill": "$--text-primary",
+                      "content": "Популярное",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "LVxcJ",
+                      "name": "popularSeeAll",
+                      "fill": "$--bg-accent",
+                      "content": "Все",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Ks9m8",
+                  "name": "Cards Row",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "IcoyK",
+                      "name": "Coffee Card 1",
+                      "width": "fill_container",
+                      "fill": "$--bg-card",
+                      "cornerRadius": 16,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": [
+                        10,
+                        10,
+                        14,
+                        10
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "zDen5",
+                          "name": "Card Image 1",
+                          "clip": true,
+                          "width": "fill_container",
+                          "height": 120,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "./images/generated-1773823924950.png",
+                            "mode": "fill"
+                          },
+                          "cornerRadius": 12,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Og9KI",
+                              "layoutPosition": "absolute",
+                              "x": 8,
+                              "y": 8,
+                              "name": "rating1",
+                              "fill": "#FFFFFFDD",
+                              "cornerRadius": 10,
+                              "gap": 4,
+                              "padding": [
+                                4,
+                                8
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "w6ujy",
+                                  "name": "star1",
+                                  "width": 12,
+                                  "height": 12,
+                                  "iconFontName": "star",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "$--star"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "ZF7lL",
+                                  "name": "ratingText1",
+                                  "fill": "$--text-primary",
+                                  "content": "4.8",
+                                  "fontFamily": "DM Sans",
+                                  "fontSize": 11,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "aZh8R",
+                          "name": "card1Info",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": [
+                            0,
+                            4
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "i18xj",
+                              "name": "card1Name",
+                              "fill": "$--text-primary",
+                              "content": "Капучино",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "QQ20A",
+                              "name": "card1Desc",
+                              "fill": "$--text-secondary",
+                              "content": "С овсяным молоком",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "08rmG",
+                          "name": "priceRow1",
+                          "width": "fill_container",
+                          "padding": [
+                            0,
+                            4
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ZCw4i",
+                              "name": "price1",
+                              "fill": "$--text-primary",
+                              "content": "₽ 320",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 16,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "XqSjE",
+                              "name": "addBtn1",
+                              "width": 32,
+                              "height": 32,
+                              "fill": "$--bg-accent",
+                              "cornerRadius": 10,
+                              "layout": "none",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "3YDgv",
+                                  "layoutPosition": "absolute",
+                                  "x": 8,
+                                  "y": 8,
+                                  "name": "addIcon1",
+                                  "width": 16,
+                                  "height": 16,
+                                  "iconFontName": "plus",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "$--text-on-accent"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "6Gfj3",
+                      "name": "Coffee Card 2",
+                      "width": "fill_container",
+                      "fill": "$--bg-card",
+                      "cornerRadius": 16,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": [
+                        10,
+                        10,
+                        14,
+                        10
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "F1w8C",
+                          "name": "Card Image 2",
+                          "clip": true,
+                          "width": "fill_container",
+                          "height": 120,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "./images/generated-1773823948603.png",
+                            "mode": "fill"
+                          },
+                          "cornerRadius": 12,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "vxWy3",
+                              "layoutPosition": "absolute",
+                              "x": 8,
+                              "y": 8,
+                              "name": "rating2",
+                              "fill": "#FFFFFFDD",
+                              "cornerRadius": 10,
+                              "gap": 4,
+                              "padding": [
+                                4,
+                                8
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "Oimo7",
+                                  "name": "star2",
+                                  "width": 12,
+                                  "height": 12,
+                                  "iconFontName": "star",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "$--star"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "BXnyA",
+                                  "name": "ratingText2",
+                                  "fill": "$--text-primary",
+                                  "content": "4.6",
+                                  "fontFamily": "DM Sans",
+                                  "fontSize": 11,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "fK8lo",
+                          "name": "card2Info",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": [
+                            0,
+                            4
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "UHAdA",
+                              "name": "card2Name",
+                              "fill": "$--text-primary",
+                              "content": "Флэт Уайт",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "EGhIe",
+                              "name": "card2Desc",
+                              "fill": "$--text-secondary",
+                              "content": "Классический",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "aZUHM",
+                          "name": "priceRow2",
+                          "width": "fill_container",
+                          "padding": [
+                            0,
+                            4
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "7CfGY",
+                              "name": "price2",
+                              "fill": "$--text-primary",
+                              "content": "₽ 290",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 16,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "T9Nq3",
+                              "name": "addBtn2",
+                              "width": 32,
+                              "height": 32,
+                              "fill": "$--bg-accent",
+                              "cornerRadius": 10,
+                              "layout": "none",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "p1tBS",
+                                  "layoutPosition": "absolute",
+                                  "x": 8,
+                                  "y": 8,
+                                  "name": "addIcon2",
+                                  "width": 16,
+                                  "height": 16,
+                                  "iconFontName": "plus",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "$--text-on-accent"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "xrXvN",
+          "name": "Tab Bar",
+          "width": "fill_container",
+          "padding": [
+            12,
+            21,
+            21,
+            21
+          ],
+          "justifyContent": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "zzJVD",
+              "name": "pill",
+              "width": "fill_container",
+              "height": 62,
+              "fill": "$--bg-card",
+              "cornerRadius": 36,
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "$--border"
+              },
+              "padding": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "j4wxR",
+                  "name": "tab1",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$--bg-accent",
+                  "cornerRadius": 26,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "ZuBWz",
+                      "name": "tab1Icon",
+                      "width": 18,
+                      "height": 18,
+                      "iconFontName": "house",
+                      "iconFontFamily": "lucide",
+                      "fill": "$--text-on-accent"
+                    },
+                    {
+                      "type": "text",
+                      "id": "BtZgm",
+                      "name": "tab1Label",
+                      "fill": "$--text-on-accent",
+                      "content": "ГЛАВНАЯ",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 10,
+                      "fontWeight": "600",
+                      "letterSpacing": 0.5
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "QSW9x",
+                  "name": "tab2",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "cornerRadius": 26,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "8R8hN",
+                      "name": "tab2Icon",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "heart",
+                      "iconFontFamily": "lucide",
+                      "fill": "$--text-tertiary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "wMKZe",
+                      "name": "tab2Label",
+                      "fill": "$--text-tertiary",
+                      "content": "ИЗБРАННОЕ",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 10,
+                      "fontWeight": "500",
+                      "letterSpacing": 0.5
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "9DCkq",
+                  "name": "tab3",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "cornerRadius": 26,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "6Ct4W",
+                      "name": "tab3Icon",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "shopping-bag",
+                      "iconFontFamily": "lucide",
+                      "fill": "$--text-tertiary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "MVFyt",
+                      "name": "tab3Label",
+                      "fill": "$--text-tertiary",
+                      "content": "ЗАКАЗЫ",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 10,
+                      "fontWeight": "500",
+                      "letterSpacing": 0.5
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "MMDjn",
+                  "name": "tab4",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "cornerRadius": 26,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "fnxMC",
+                      "name": "tab4Icon",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "user",
+                      "iconFontFamily": "lucide",
+                      "fill": "$--text-tertiary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "vFUoX",
+                      "name": "tab4Label",
+                      "fill": "$--text-tertiary",
+                      "content": "ПРОФИЛЬ",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 10,
+                      "fontWeight": "500",
+                      "letterSpacing": 0.5
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "8IqN6",
+      "x": 502,
+      "y": 0,
+      "name": "Design Kit",
+      "width": 760,
+      "fill": "#FFFFFF",
+      "layout": "vertical",
+      "gap": 48,
+      "padding": 40,
+      "children": [
+        {
+          "type": "text",
+          "id": "xsq3z",
+          "name": "kitTitle",
+          "fill": "$--text-primary",
+          "content": "Coffee App — Design Kit",
+          "fontFamily": "Bricolage Grotesque",
+          "fontSize": 28,
+          "fontWeight": "700"
+        },
+        {
+          "type": "text",
+          "id": "Gby4z",
+          "name": "kitSubtitle",
+          "fill": "$--text-secondary",
+          "content": "Базовые компоненты и стили",
+          "fontFamily": "DM Sans",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "EMeqC",
+          "name": "Colors Section",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 20,
+          "children": [
+            {
+              "type": "text",
+              "id": "Zc8y9",
+              "name": "colorsTitle",
+              "fill": "$--text-primary",
+              "content": "Цвета",
+              "fontFamily": "Bricolage Grotesque",
+              "fontSize": 20,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "7esAO",
+              "name": "colorsRow",
+              "width": "fill_container",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "3wQr0",
+                  "name": "c1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "HcAYP",
+                      "name": "c1Swatch",
+                      "width": "fill_container",
+                      "height": 56,
+                      "fill": "$--bg-accent",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "text",
+                      "id": "dEvkZ",
+                      "name": "c1Label",
+                      "fill": "$--text-primary",
+                      "content": "Accent",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "YXhUN",
+                      "name": "c1Hex",
+                      "fill": "$--text-tertiary",
+                      "content": "#C67C4E",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "lZ1Fs",
+                  "name": "c2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "xaw98",
+                      "name": "c2Swatch",
+                      "width": "fill_container",
+                      "height": 56,
+                      "fill": "$--text-primary",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "text",
+                      "id": "YgdtT",
+                      "name": "c2Label",
+                      "fill": "$--text-primary",
+                      "content": "Primary",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "1Epqb",
+                      "name": "c2Hex",
+                      "fill": "$--text-tertiary",
+                      "content": "#1A1A1A",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "VhJrX",
+                  "name": "c3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "8h3y1",
+                      "name": "c3Swatch",
+                      "width": "fill_container",
+                      "height": 56,
+                      "fill": "$--text-secondary",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "text",
+                      "id": "aAPEk",
+                      "name": "c3Label",
+                      "fill": "$--text-primary",
+                      "content": "Secondary",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "3AWos",
+                      "name": "c3Hex",
+                      "fill": "$--text-tertiary",
+                      "content": "#6B7280",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "mNzSa",
+                  "name": "c4",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "hsniu",
+                      "name": "c4Swatch",
+                      "width": "fill_container",
+                      "height": 56,
+                      "fill": "$--bg-card",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "text",
+                      "id": "2TBGw",
+                      "name": "c4Label",
+                      "fill": "$--text-primary",
+                      "content": "Surface",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "5AjBI",
+                      "name": "c4Hex",
+                      "fill": "$--text-tertiary",
+                      "content": "#F6F7F8",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "agvou",
+                  "name": "c5",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Axn7n",
+                      "name": "c5Swatch",
+                      "width": "fill_container",
+                      "height": 56,
+                      "fill": "$--bg-accent-light",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "text",
+                      "id": "1Tjm2",
+                      "name": "c5Label",
+                      "fill": "$--text-primary",
+                      "content": "Accent Light",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ZQURA",
+                      "name": "c5Hex",
+                      "fill": "$--text-tertiary",
+                      "content": "#F5E6D8",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "9gWoW",
+          "name": "Typography Section",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 20,
+          "children": [
+            {
+              "type": "text",
+              "id": "8cOxG",
+              "name": "typoTitle",
+              "fill": "$--text-primary",
+              "content": "Типографика",
+              "fontFamily": "Bricolage Grotesque",
+              "fontSize": 20,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "od3jg",
+              "name": "typoGrid",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "4TL0W",
+                  "name": "t1Row",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "nxwwh",
+                      "name": "t1Label",
+                      "fill": "$--text-tertiary",
+                      "content": "Heading 1 — Bricolage Grotesque 28 / Bold",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "pBs5j",
+                      "name": "t1Sample",
+                      "fill": "$--text-primary",
+                      "content": "Кофе дня",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 28,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "rRfo4",
+                  "name": "t2Row",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "A9MHs",
+                      "name": "t2Label",
+                      "fill": "$--text-tertiary",
+                      "content": "Heading 2 — Bricolage Grotesque 20 / Bold",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "O4Go3",
+                      "name": "t2Sample",
+                      "fill": "$--text-primary",
+                      "content": "Популярное",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "hmmNL",
+                  "name": "t3Row",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ehFJ8",
+                      "name": "t3Label",
+                      "fill": "$--text-tertiary",
+                      "content": "Body — DM Sans 15 / Semibold",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "pJzIx",
+                      "name": "t3Sample",
+                      "fill": "$--text-primary",
+                      "content": "Капучино с овсяным молоком",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "yXlZ0",
+                  "name": "t4Row",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "JQhTC",
+                      "name": "t4Label",
+                      "fill": "$--text-tertiary",
+                      "content": "Caption — DM Sans 12 / Regular",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "DAH3M",
+                      "name": "t4Sample",
+                      "fill": "$--text-secondary",
+                      "content": "Классический рецепт",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "djFC4",
+                  "name": "t5Row",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "OR1iT",
+                      "name": "t5Label",
+                      "fill": "$--text-tertiary",
+                      "content": "Price — DM Sans 16 / Bold",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "G0mSa",
+                      "name": "t5Sample",
+                      "fill": "$--text-primary",
+                      "content": "₽ 320",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "HjnNu",
+          "name": "Components Section",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 24,
+          "children": [
+            {
+              "type": "text",
+              "id": "pFXLj",
+              "name": "compTitle",
+              "fill": "$--text-primary",
+              "content": "Компоненты",
+              "fontFamily": "Bricolage Grotesque",
+              "fontSize": 20,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "8cPLQ",
+              "name": "btnSection",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "4HkgE",
+                  "name": "btnLabel",
+                  "fill": "$--text-secondary",
+                  "content": "Кнопки",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 13,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "dk0Ap",
+                  "name": "btnRow",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "hRjTM",
+                      "name": "component/Button Primary",
+                      "reusable": true,
+                      "fill": "$--bg-accent",
+                      "cornerRadius": 16,
+                      "gap": 8,
+                      "padding": [
+                        12,
+                        24
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "58FQl",
+                          "name": "btnPIcon",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "shopping-cart",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--text-on-accent"
+                        },
+                        {
+                          "type": "text",
+                          "id": "A4v8G",
+                          "name": "btnPText",
+                          "fill": "$--text-on-accent",
+                          "content": "В корзину",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "L2XYW",
+                      "name": "component/Button Secondary",
+                      "reusable": true,
+                      "fill": "$--bg-card",
+                      "cornerRadius": 16,
+                      "gap": 8,
+                      "padding": [
+                        12,
+                        24
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "B7V6S",
+                          "name": "btnSIcon",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "heart",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--text-secondary"
+                        },
+                        {
+                          "type": "text",
+                          "id": "zsBAr",
+                          "name": "btnSText",
+                          "fill": "$--text-primary",
+                          "content": "Избранное",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "icenx",
+                      "name": "component/Button Icon",
+                      "reusable": true,
+                      "width": 44,
+                      "height": 44,
+                      "fill": "$--bg-accent",
+                      "cornerRadius": 12,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "hrKHu",
+                          "layoutPosition": "absolute",
+                          "x": 13,
+                          "y": 13,
+                          "name": "btnIconInner",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "plus",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--text-on-accent"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "CtIi5",
+                      "name": "component/Button Small",
+                      "reusable": true,
+                      "width": 32,
+                      "height": 32,
+                      "fill": "$--bg-accent",
+                      "cornerRadius": 10,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "vW9jW",
+                          "layoutPosition": "absolute",
+                          "x": 8,
+                          "y": 8,
+                          "name": "btnSmallIcon",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "plus",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--text-on-accent"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "VrJVE",
+              "name": "catSection",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "dBocR",
+                  "name": "catLabel",
+                  "fill": "$--text-secondary",
+                  "content": "Категории",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 13,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "8haXb",
+                  "name": "catRow",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "NkzkR",
+                      "name": "component/Pill Active",
+                      "reusable": true,
+                      "fill": "$--bg-accent",
+                      "cornerRadius": 20,
+                      "padding": [
+                        8,
+                        16
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "peweO",
+                          "name": "label",
+                          "fill": "$--text-on-accent",
+                          "content": "Все",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mYY16",
+                      "name": "component/Pill Inactive",
+                      "reusable": true,
+                      "fill": "$--bg-card",
+                      "cornerRadius": 20,
+                      "padding": [
+                        8,
+                        16
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "LZgA5",
+                          "name": "label",
+                          "fill": "$--text-secondary",
+                          "content": "Капучино",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "6OPYT",
+                      "type": "ref",
+                      "ref": "mYY16",
+                      "name": "p3",
+                      "x": 174,
+                      "width": "fit_content",
+                      "height": "fit_content",
+                      "descendants": {
+                        "LZgA5": {
+                          "content": "Латте",
+                          "x": 16,
+                          "y": 8
+                        }
+                      }
+                    },
+                    {
+                      "id": "BzhkA",
+                      "type": "ref",
+                      "ref": "mYY16",
+                      "name": "p4",
+                      "x": 255,
+                      "width": "fit_content",
+                      "height": "fit_content",
+                      "descendants": {
+                        "LZgA5": {
+                          "content": "Эспрессо",
+                          "x": 16,
+                          "y": 8
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ZTE1o",
+              "name": "badgeSection",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "3kIgN",
+                  "name": "badgeLabel",
+                  "fill": "$--text-secondary",
+                  "content": "Бейджи",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 13,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "dSjH1",
+                  "name": "badgeRow",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "hlisO",
+                      "name": "component/Rating Badge",
+                      "reusable": true,
+                      "fill": "#FFFFFFDD",
+                      "cornerRadius": 10,
+                      "gap": 4,
+                      "padding": [
+                        4,
+                        8
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "ZxMLS",
+                          "name": "ratingStar",
+                          "width": 12,
+                          "height": 12,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--star"
+                        },
+                        {
+                          "type": "text",
+                          "id": "REPvz",
+                          "name": "value",
+                          "fill": "$--text-primary",
+                          "content": "4.8",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 11,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "a563W",
+                      "name": "component/Promo Badge",
+                      "reusable": true,
+                      "fill": "$--star",
+                      "cornerRadius": 10,
+                      "padding": [
+                        4,
+                        10
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "2LRcQ",
+                          "name": "label",
+                          "fill": "$--text-primary",
+                          "content": "АКЦИЯ",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SIXT0",
+                      "name": "component/New Badge",
+                      "reusable": true,
+                      "fill": "$--success",
+                      "cornerRadius": 10,
+                      "padding": [
+                        4,
+                        10
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "cqnH1",
+                          "name": "label",
+                          "fill": "#FFFFFF",
+                          "content": "НОВИНКА",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "DKOyG",
+              "name": "searchSection",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "uBh2F",
+                  "name": "searchLabel",
+                  "fill": "$--text-secondary",
+                  "content": "Поиск",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 13,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "bHHMJ",
+                  "name": "component/Search Bar",
+                  "reusable": true,
+                  "width": "fill_container",
+                  "height": 52,
+                  "fill": "$--bg-card",
+                  "cornerRadius": 16,
+                  "gap": 10,
+                  "padding": [
+                    0,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "rizSA",
+                      "name": "sIcon",
+                      "width": 18,
+                      "height": 18,
+                      "iconFontName": "search",
+                      "iconFontFamily": "lucide",
+                      "fill": "$--text-tertiary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "bNH6p",
+                      "name": "placeholder",
+                      "fill": "$--text-tertiary",
+                      "content": "Найти кофе...",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "80uWA",
+                      "name": "sSpacer",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "IxebM",
+                      "name": "filterButton",
+                      "width": 36,
+                      "height": 36,
+                      "fill": "$--bg-accent",
+                      "cornerRadius": 10,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "nJAi8",
+                          "layoutPosition": "absolute",
+                          "x": 10,
+                          "y": 10,
+                          "name": "sFilterIcon",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "sliders-horizontal",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--text-on-accent"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "NHapZ",
+              "name": "cardSection",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "iv90t",
+                  "name": "cardLabel",
+                  "fill": "$--text-secondary",
+                  "content": "Карточка кофе",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 13,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "yl8ql",
+                  "name": "cardRow",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "x0Z27",
+                      "name": "component/Coffee Card",
+                      "reusable": true,
+                      "width": 170,
+                      "fill": "$--bg-card",
+                      "cornerRadius": 16,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": [
+                        10,
+                        10,
+                        14,
+                        10
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "NAqTu",
+                          "name": "image",
+                          "clip": true,
+                          "width": "fill_container",
+                          "height": 120,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "./images/generated-1773824216634.png",
+                            "mode": "fill"
+                          },
+                          "cornerRadius": 12,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "7qTtJ",
+                              "layoutPosition": "absolute",
+                              "x": 8,
+                              "y": 8,
+                              "name": "ratingBadge",
+                              "fill": "#FFFFFFDD",
+                              "cornerRadius": 10,
+                              "gap": 4,
+                              "padding": [
+                                4,
+                                8
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "UXdDI",
+                                  "name": "cardStar",
+                                  "width": 12,
+                                  "height": 12,
+                                  "iconFontName": "star",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "$--star"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "1pqc4",
+                                  "name": "rating",
+                                  "fill": "$--text-primary",
+                                  "content": "4.8",
+                                  "fontFamily": "DM Sans",
+                                  "fontSize": 11,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "2VyND",
+                          "name": "info",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": [
+                            0,
+                            4
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "q2UAp",
+                              "name": "name",
+                              "fill": "$--text-primary",
+                              "content": "Эспрессо",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Umhmp",
+                              "name": "description",
+                              "fill": "$--text-secondary",
+                              "content": "Классический",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "5YHh9",
+                          "name": "priceRow",
+                          "width": "fill_container",
+                          "padding": [
+                            0,
+                            4
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "p640l",
+                              "name": "price",
+                              "fill": "$--text-primary",
+                              "content": "₽ 180",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 16,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "QQJOD",
+                              "name": "addButton",
+                              "width": 32,
+                              "height": 32,
+                              "fill": "$--bg-accent",
+                              "cornerRadius": 10,
+                              "layout": "none",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "tJNIK",
+                                  "layoutPosition": "absolute",
+                                  "x": 8,
+                                  "y": 8,
+                                  "name": "cardAddIcon",
+                                  "width": 16,
+                                  "height": 16,
+                                  "iconFontName": "plus",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "$--text-on-accent"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "a1zwi",
+                      "type": "ref",
+                      "ref": "x0Z27",
+                      "name": "card2",
+                      "x": 194,
+                      "height": "fit_content",
+                      "descendants": {
+                        "NAqTu": {
+                          "width": "fill_container",
+                          "x": 10,
+                          "y": 10
+                        },
+                        "7qTtJ": {
+                          "width": "fit_content",
+                          "height": "fit_content"
+                        },
+                        "UXdDI": {
+                          "x": 8,
+                          "y": 5
+                        },
+                        "1pqc4": {
+                          "content": "4.6",
+                          "x": 24,
+                          "y": 4
+                        },
+                        "2VyND": {
+                          "width": "fill_container",
+                          "height": "fit_content",
+                          "x": 10,
+                          "y": 140
+                        },
+                        "q2UAp": {
+                          "content": "Латте",
+                          "x": 4
+                        },
+                        "Umhmp": {
+                          "content": "С миндальным молоком",
+                          "x": 4,
+                          "y": 24
+                        },
+                        "5YHh9": {
+                          "width": "fill_container",
+                          "height": "fit_content",
+                          "x": 10,
+                          "y": 191
+                        },
+                        "p640l": {
+                          "content": "₽ 350",
+                          "x": 4,
+                          "y": 5.5
+                        },
+                        "QQJOD": {
+                          "x": 114
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "kwDK4",
+              "name": "tabSection",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "J5m0B",
+                  "name": "tabLabel",
+                  "fill": "$--text-secondary",
+                  "content": "Таб-бар",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 13,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "SdVjf",
+                  "name": "tabRow",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "7UQyk",
+                      "name": "component/Tab Active",
+                      "reusable": true,
+                      "width": 80,
+                      "height": 54,
+                      "fill": "$--bg-accent",
+                      "cornerRadius": 26,
+                      "layout": "vertical",
+                      "gap": 4,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "7EZss",
+                          "name": "icon",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "house",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--text-on-accent"
+                        },
+                        {
+                          "type": "text",
+                          "id": "5xm0e",
+                          "name": "label",
+                          "fill": "$--text-on-accent",
+                          "content": "ГЛАВНАЯ",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 0.5
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "348DO",
+                      "name": "component/Tab Inactive",
+                      "reusable": true,
+                      "width": 80,
+                      "height": 54,
+                      "cornerRadius": 26,
+                      "layout": "vertical",
+                      "gap": 4,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "IAHr4",
+                          "name": "icon",
+                          "width": 20,
+                          "height": 20,
+                          "iconFontName": "heart",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--text-tertiary"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Y314U",
+                          "name": "label",
+                          "fill": "$--text-tertiary",
+                          "content": "ИЗБРАННОЕ",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 10,
+                          "fontWeight": "500",
+                          "letterSpacing": 0.5
+                        }
+                      ]
+                    },
+                    {
+                      "id": "7J6AJ",
+                      "type": "ref",
+                      "ref": "348DO",
+                      "name": "t3",
+                      "x": 176,
+                      "descendants": {
+                        "IAHr4": {
+                          "iconFontName": "shopping-bag",
+                          "x": 30,
+                          "y": 8
+                        },
+                        "Y314U": {
+                          "content": "ЗАКАЗЫ",
+                          "x": 18.5,
+                          "y": 32
+                        }
+                      }
+                    },
+                    {
+                      "id": "wP3s4",
+                      "type": "ref",
+                      "ref": "348DO",
+                      "name": "t4",
+                      "x": 264,
+                      "descendants": {
+                        "IAHr4": {
+                          "iconFontName": "user",
+                          "x": 30,
+                          "y": 8
+                        },
+                        "Y314U": {
+                          "content": "ПРОФИЛЬ",
+                          "x": 12.5,
+                          "y": 32
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "--bg": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "--bg-accent": {
+      "type": "color",
+      "value": "#C67C4E"
+    },
+    "--bg-accent-light": {
+      "type": "color",
+      "value": "#F5E6D8"
+    },
+    "--bg-card": {
+      "type": "color",
+      "value": "#F6F7F8"
+    },
+    "--border": {
+      "type": "color",
+      "value": "#E5E7EB"
+    },
+    "--star": {
+      "type": "color",
+      "value": "#FCD34D"
+    },
+    "--success": {
+      "type": "color",
+      "value": "#22C55E"
+    },
+    "--text-on-accent": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "--text-primary": {
+      "type": "color",
+      "value": "#1A1A1A"
+    },
+    "--text-secondary": {
+      "type": "color",
+      "value": "#6B7280"
+    },
+    "--text-tertiary": {
+      "type": "color",
+      "value": "#9CA3AF"
+    }
+  }
+}
